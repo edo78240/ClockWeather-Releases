@@ -111,3 +111,13 @@ Chaque Release publiée sur ce dépôt inclut :
 | Mode 7 jours | Mode heure par heure (au clic) |
 |:---:|:---:|
 | ![ClockWeather 4×2 7j - 7 jours](docs/screenshots/widget-4x2-7d.png) | ![ClockWeather 4×2 7j - Heure par heure](docs/screenshots/widget-4x2-7h.png) |
+
+### Autres formats (`4×1` et `4×2`)
+
+| Format 4×1 | Format 4×2 |
+|:---:|:---:|
+| ![ClockWeather 4×1](docs/screenshots/widget-4x1.png) | ![ClockWeather 4×2](docs/screenshots/widget-4x2.png) |
+
+### Écran de réglages (aperçu temps réel)
+
+<img src="docs/screenshots/settings.png" alt="Écran de réglages ClockWeather" width="320" />
