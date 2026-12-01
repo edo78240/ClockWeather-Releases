@@ -118,9 +118,13 @@ Chaque Release publiée sur ce dépôt inclut :
 
 * L'APK Release signé (`ClockWeather-vX.Y.apk`)
 * Le fichier de métadonnées `update.json` contenant l'empreinte **SHA-256** vérifiée automatiquement par l'application avant toute installation.
+### Aperçu du widget `ClockWeather 4×3` (heure par heure + semaine + podomètre + personnage météo)
+
+<img src="docs/screenshots/widget-4x3.png" alt="ClockWeather 4×3 avec podomètre et personnage météo" width="460" />
+
 ### Aperçu du widget `ClockWeather 4×2 7j`
 
-| Mode 7 jours | Mode heure par heure (au clic) |
+| Mode 7 jours | Mode heure par heure (avec personnage météo) |
 |:---:|:---:|
 | ![ClockWeather 4×2 7j - 7 jours](docs/screenshots/widget-4x2-7d.png) | ![ClockWeather 4×2 7j - Heure par heure](docs/screenshots/widget-4x2-7h.png) |
 
