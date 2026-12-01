@@ -22,7 +22,10 @@
 
 ### Formats & Mise en page
 
-* **2 formats de widget** : **4×1** (compact) et **4×2** (heure en grand centrée + ligne complète en dessous).
+* **3 formats de widget** :
+  * **4×1** (compact) : horloge/date à gauche, prévisions 5 jours ou animation au centre, météo actuelle à droite.
+  * **4×2** : heure en grand centrée sur la première ligne + ligne complète en dessous.
+  * **4×2 7j** : date au-dessus de l'heure (centrée automatiquement sans animation), piste d'animation optionnelle, météo actuelle à droite et bande inférieure pleine largeur dédiée aux prévisions jusqu'à **7 jours** avec police agrandie.
 * Gestion dynamique des tailles, alignements et positions.
 
 ### Personnalisation visuelle
@@ -34,7 +37,8 @@
 
 ### Météo & Prévisions (sans clé API)
 
-* Prévisions jusqu'à **5 jours** avec indicateur de la dernière synchronisation.
+* Prévisions jusqu'à **7 jours** (configurable de 2 à 7 jours ou masqué sur le format `4×2 7j`) avec indicateur de la dernière synchronisation.
+* **Bascule 7 jours ↔ Heure par heure au clic** (format `4×2 7j`) : un tap sur les prévisions affiche instantanément les **7 prochains créneaux d'1 heure** depuis le cache local, sans appel réseau.
 * **Sélecteur de source météo** directement dans les réglages, avec bascule automatique en cas d'indisponibilité :
 
 | Source météo | Détails |
