@@ -24,24 +24,35 @@
 
 * **4 formats de widget** :
   * **4×1** (compact) : horloge/date à gauche, prévisions 5 jours ou animation au centre, météo actuelle à droite.
-  * **4×2** : heure en grand centrée sur la première ligne (jusqu'à `110 sp`), podomètre optionnel, puis ligne complète en dessous.
-  * **4×2 7j** : date au-dessus de l'heure (centrée automatiquement sans animation), piste d'animation optionnelle, météo actuelle à droite, podomètre optionnel et bande inférieure pleine largeur dédiée aux prévisions jusqu'à **7 jours** avec bascule heure par heure au clic.
-  * **4×3** (complet) : date + heure + météo actuelle en haut, podomètre optionnel au-dessus des prévisions, puis affichage **simultané** des prévisions **heure par heure du jour** (7 créneaux d'1 h) et des prévisions **de la semaine** (`J+1` à `J+7`).
-* Gestion dynamique des tailles (Heure jusqu'à `110 sp` sur `4×2` / `104 sp` sur `4×2 7j` et `4×3`, Date jusqu'à `54 sp`), alignements et positions.
+  * **4×2** : heure en grand centrée sur la première ligne (jusqu'à `110 sp`), podomètre optionnel ancré dans la zone haute, puis ligne complète en dessous.
+  * **4×2 7j** : date au-dessus de l'heure, piste d'animation optionnelle, météo actuelle, podomètre optionnel et bande inférieure pleine largeur dédiée aux prévisions jusqu'à **7 jours** avec bascule heure par heure au clic.
+  * **4×3** (complet) : date (`17 sp` par défaut) + heure (`56 sp` par défaut) + météo actuelle (`14 sp` ville / `24 sp` température) alignées en haut, podomètre optionnel au-dessus des prévisions, puis affichage **simultané** des prévisions **heure par heure du jour** (7 créneaux d'1 h) et des prévisions **de la semaine** (`J+1` à `J+7`).
+* **Alignement & inversion sur tous les formats (`4×1`, `4×2`, `4×2 7j`, `4×3`)** : choix entre **Standard** (Date/Heure à gauche · Météo à droite), **Centré**, ou **Inversé** (Météo à gauche · Date/Heure à droite), avec alignement horizontal parfait entre la date et le nom de la ville.
+* Gestion dynamique des tailles : Heure jusqu'à `110 sp` (`4×2`) / `104 sp` (`4×2 7j` et `4×3`), Date jusqu'à `54 sp`, Ville jusqu'à `24 sp`, Température jusqu'à `36 sp`.
 
-### Personnalisation visuelle
+### Personnalisation visuelle & Mode Nuit
 
-* **Arrière-plan** : fond uni (sombre ou clair) ou **Météo dynamique** adaptée aux conditions actuelles.
-* **Transparence** réglable de **0 à 100 %**.
+* **Arrière-plan** : fond uni (sombre ou clair) ou **Météo dynamique** adaptée aux conditions actuelles, avec **transparence** réglable de **0 à 100 %**.
+* **Mode Nuit & Lune dorée astronomique (zéro réseau, zéro GMS)** :
+  * La nuit, le widget s'assombrit subtilement (ciel étoilé et doux relief nocturne) tout en respectant votre niveau de transparence.
+  * Affichage de la **vraie phase lunaire du moment** (nouvelle lune, croissant, quartier, gibbeuse, pleine lune) rendue en **lune dorée lumineuse avec halo et 2 étoiles `✦`**.
+  * **Placement au choix** : **à côté de la météo du jour** ou **à côté de l'heure**, plus mini lunes dorées dans les prévisions heure par heure nocturnes.
+* **Icônes minimalistes** : icône d'agenda vectorielle dans sa pastille vitrée à côté de la date et épingle de localisation minimaliste à côté de la ville, teintées automatiquement selon la couleur de votre thème.
 * Personnalisation des **polices** et des **couleurs**.
 * **Personnages météo animés (calque discret · `4×2`, `4×2 7j`, `4×3`)** : un personnage entre par le bord gauche du widget, marche, marque une pause puis sort par le bord droit avant de revenir. Tenue et accessoires s'adaptent automatiquement au temps du jour (*soleil / lunettes*, *nuageux / écharpe*, *pluie / parapluie*, *orage / ciré*, *neige / skieur*, *nuit claire / lanterne*), avec choix du style **Flat (épuré)** ou **Cartoon (BD)**, taille réglable (jusqu'à `148 dp` sur `4×3`) et vitesse. *(Mode exclusif, non combinable avec les émoticônes ou images mobiles.)*
 * **Animation 60 fps optionnelle** : animation aller/retour fluide (60 frames) à partir d'un émoticône ou d'une image de votre galerie (`PNG`/`JPG`), affichable seule ou combinée aux prévisions.
 
+### Interface de configuration interactive
+
+* **Prévisualisation temps réel ancrée en haut** : l'aperçu reste toujours visible pendant le défilement des réglages et reproduit fidèlement les proportions réelles du widget posé sur votre écran d'accueil.
+* **Aperçu directement cliquable** : touchez la date, l'heure, la lune, la ville, la température, le podomètre, les prévisions, l'animation, le raccourci réglages ou le fond dans l'aperçu pour défiler instantanément vers le paramètre correspondant (un second tap sur l'heure, la date, la ville, le podomètre ou les prévisions alterne entre les réglages associés).
+* **Simulateur de conditions météo** (Soleil, Éclaircies, Nuageux, Pluie, Neige, Orage, **Nuit claire**, **Nuit pluvieuse**) accessible quel que soit le type de fond.
+
 ### Podomètre intégré (100 % sans GMS · `4×2`, `4×2 7j`, `4×3`)
 
 * Compteur de pas quotidien basé sur le capteur matériel natif Android (`TYPE_STEP_COUNTER`), **sans Google Play Services** et sans service permanent en arrière-plan (impact batterie quasi nul).
-* Affiché dans sa propre bande dédiée juste au-dessus des prévisions (toujours lisible même avec une grande heure), **actualisable d'un tap** directement sur le widget, avec remise à zéro automatique à minuit et résilience aux redémarrages.
-* **Taille réglable** (`10` à `34 sp`), **émoticône personnalisable** (`👟` par défaut, raccourcis rapides ou choix libre) et bouton de remise à zéro manuelle.
+* Ancré dans le bas de la zone haute juste au-dessus des prévisions (jamais sous les prévisions et **sans jamais couper ni réduire l'heure**, même à grande taille), **actualisable d'un tap** directement sur le widget, avec remise à zéro automatique à minuit et résilience aux redémarrages.
+* **Alignement horizontal au choix** (**Gauche**, **Centre** ou **Droite**), **taille réglable** (`10` à `34 sp`), **émoticône personnalisable** (`👟` par défaut, raccourcis rapides ou choix libre) et bouton de remise à zéro manuelle.
 
 ### Météo & Prévisions (sans clé API)
 
@@ -62,8 +73,8 @@
 
 * Ouverture directe de vos applications **Horloge** et **Météo** au clic sur le widget.
 * **Raccourci réglages discret** *(idéal sur ColorOS lorsque Horloge et Météo sont déjà assignées)* :
-  * **Ville affichée** : petit trait discret cliquable au-dessus du nom de la ville.
-  * **Ville masquée** : émoticône personnalisable à côté des prévisions météo.
+  * **Style au choix** : **Trait discret** ou **Émoticône personnalisable** (`⚙️` par défaut, raccourcis rapides ou choix libre).
+  * Toujours placé **en haut au-dessus de la météo du jour** (à droite ou à gauche selon votre alignement), sans coupure d'arrondi.
 
 ### Mises à jour intégrées (à partir de la v1.16)
 
